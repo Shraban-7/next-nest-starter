@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.env
+.env.local
+*.log
+.DS_Store
+tmp
+generated
+demo-app
+.turbo
+01_NEXT_NEST_POSTGRES_STARTER.md
