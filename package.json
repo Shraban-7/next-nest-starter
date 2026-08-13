@@ -4,10 +4,11 @@
   "description": "Configurable Next.js + NestJS + PostgreSQL starter builder",
   "type": "module",
   "bin": {
-    "starter": "./dist/index.js"
+    "starter": "bin/starter.js"
   },
   "main": "./dist/index.js",
   "files": [
+    "bin",
     "dist"
   ],
   "scripts": {
